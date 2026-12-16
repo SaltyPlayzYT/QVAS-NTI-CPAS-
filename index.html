@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Queensland NTI</title>
+  <link rel="stylesheet" href="/kiosk.css">
+</head>
+<body>
+  <div class="stage" id="stage">
+    <div class="clock-bar">
+      <button type="button" class="brand" aria-label="Open settings">LARPTransit</button>
+      <div class="clock-date" id="clock-date"></div>
+      <div class="clock-time" id="clock-time"></div>
+    </div>
+
+    <div class="content" id="content"></div>
+
+    <div class="pid-ticker" id="pid-ticker" aria-live="polite">
+      <span class="pid-ticker-text" id="pid-ticker-text"></span>
+    </div>
+
+    <nav class="footer" id="footer">
+      <button type="button" class="foot-btn" id="home-btn">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 12h3v8h5v-6h4v6h5v-8h3z"/></svg>
+        <span>Home</span>
+      </button>
+      <button type="button" class="foot-btn" id="from-city-btn" style="display:none">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>
+        <span class="two-line">From<br>Brisbane<br>City</span>
+      </button>
+      <button type="button" class="foot-btn" id="city-btn">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>
+        <span class="two-line">To<br>Brisbane<br>City</span>
+      </button>
+      <button type="button" class="foot-btn" id="list-btn">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6v2h4a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h4zm1.5 2v2h3V4zM7 9v2h2V9zm4 0v2h6V9zm-4 4v2h2v-2zm4 0v2h6v-2zm-4 4v2h2v-2zm4 0v2h6v-2z"/></svg>
+        <span class="two-line">Train<br>List</span>
+      </button>
+    </nav>
+  </div>
+
+  <script src="/audiocache.js"></script>
+  <script src="/announcer.js"></script>
+  <script src="/cpasAnnouncer.js"></script>
+  <script src="/kiosk.js"></script>
+</body>
+</html>

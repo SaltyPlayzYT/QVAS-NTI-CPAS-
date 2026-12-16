@@ -1,0 +1,58 @@
+[
+  {
+    "id": "19e61d51-3909-4c98-9c4f-ef6b7f02cc04",
+    "type": "nti",
+    "name": "NTI 1",
+    "station": "enoggera",
+    "volume": 25,
+    "voice": "ross",
+    "screenOn": true,
+    "status": "active"
+  },
+  {
+    "id": "039e5a80-5dff-49ce-bd65-de57fcc9824c",
+    "type": "nti",
+    "name": "NTI 2",
+    "station": "",
+    "volume": 25,
+    "voice": "ross",
+    "screenOn": true,
+    "status": "active"
+  },
+  {
+    "id": "dda6602d-e9a9-4208-b118-a708975551af",
+    "type": "nti",
+    "name": "NTI 3",
+    "station": "",
+    "volume": 25,
+    "screenOn": true,
+    "status": "active"
+  },
+  {
+    "id": "5b6f1c69-ca91-4e4e-9a04-b15fd9097373",
+    "type": "nti",
+    "name": "NTI 4",
+    "station": "altandi",
+    "volume": 25,
+    "screenOn": true,
+    "status": "active"
+  },
+  {
+    "id": "88718015-e91d-4bd3-93ed-c4195521c0fe",
+    "type": "nti",
+    "name": "NTI 5",
+    "station": "",
+    "volume": 25,
+    "screenOn": true,
+    "status": "active"
+  },
+  {
+    "id": "46c3546a-4fc1-44e4-93a2-75dc0a6a9a06",
+    "type": "nti",
+    "name": "NTI 6",
+    "station": "keperra",
+    "volume": 25,
+    "screenOn": true,
+    "status": "active"
+  }
+]

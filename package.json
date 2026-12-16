@@ -1,0 +1,48 @@
+{
+  "name": "queensland-nti-cpas",
+  "version": "1.1.0",
+  "description": "Queensland Network Train Information and platform announcements",
+  "author": "QSimulations",
+  "private": true,
+  "main": "electron-main.js",
+  "scripts": {
+    "start": "electron .",
+    "server": "node server.js",
+    "build": "electron-builder --win nsis"
+  },
+  "build": {
+    "appId": "com.qsimulations.queenslandnticpas",
+    "productName": "Queensland NTI-CPAS",
+    "files": [
+      "announcer.js",
+      "audiocache.js",
+      "cpasAnnouncer.js",
+      "electron-main.js",
+      "gtfsUpdater.js",
+      "index.html",
+      "kiosk.css",
+      "kiosk.js",
+      "realtime.js",
+      "server.js",
+      "chirp.wav",
+      "helvetica-neue-bold-italic.otf",
+      "audio/**/*",
+      "CPAS/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "SEQ_GTFS",
+        "to": "initial-gtfs",
+        "filter": ["routes.txt", "stops.txt", "trips.txt", "stop_times.txt", "calendar.txt", "calendar_dates.txt"]
+      }
+    ],
+    "win": {
+      "target": "nsis"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  }
+}
